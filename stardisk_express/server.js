@@ -19,7 +19,7 @@ const welcomeMail = require("./services/mail")
 
 // CORS policy
 app.use(cors({
-  origin: "http://localhost:5175"
+  origin: "http://localhost:5173"
 }))
 
 // body parser
